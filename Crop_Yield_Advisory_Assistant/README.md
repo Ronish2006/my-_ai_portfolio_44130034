@@ -6,8 +6,7 @@ An AI-powered agriculture data analysis and bilingual advisory web application b
 
 ## Live Demo & Streamlit URL
 
-- **Streamlit Community Cloud URL:** `[Add your deployed Streamlit URL here, e.g., https://your-app-name.streamlit.app/]`
-- **Local URL (when running in VS Code):** `http://localhost:8501`
+- **Streamlit Community Cloud URL:** `https://cropyieldadvisoryassistant-jrkfgzfyydtgqf2ihrnfzg.streamlit.app/`
 
 ---
 
