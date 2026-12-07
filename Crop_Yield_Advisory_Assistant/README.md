@@ -6,7 +6,8 @@ An AI-powered agriculture data analysis and bilingual advisory web application b
 
 ## Live Demo & Streamlit URL
 
-- **Streamlit Community Cloud URL:** `https://cropyieldadvisoryassistant-jrkfgzfyydtgqf2ihrnfzg.streamlit.app/`
+- **Live Application:** [Open Crop Yield Advisory Assistant](https://cropyieldadvisoryassistant-jrkfgzfyydtgqf2ihrnfzg.streamlit.app/)
+
 
 ---
 
